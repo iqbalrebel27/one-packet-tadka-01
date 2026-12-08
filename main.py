@@ -1,3 +1,10 @@
+"""Entry for the "One Packet, One Genius Upgrade" competition.
+
+A one-sentence instant-noodle upgrade: a sizzling tadka of mustard seeds,
+curry leaves and garlic poured over the noodles. Writes the line to
+/output/entry.txt.
+"""
+
 import os
 
 LINE = "Pop mustard seeds, curry leaves and sliced garlic in hot oil till they crackle, then pour it sizzling over the noodles: strands turn glossy, and the steam smells of toasted spice."
